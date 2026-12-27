@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "3-codigo/31-como-encarar-la-implementacion.md",
+                "file": "3-codigo/34-proyecto-una-neurona.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,24 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "31-como-encarar-la-implementacion"
+              "title": "34-proyecto-una-neurona"
+            }
+          },
+          {
+            "id": "c76c415bd9f19cbd",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "1-matematica/14-regla-de-la-cadena.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "14-regla-de-la-cadena"
             }
           },
           {
@@ -64,7 +81,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "90-glosario.md",
+                "file": "91-recursos.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -72,7 +89,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "90-glosario"
+              "title": "91-recursos"
             }
           }
         ]
@@ -245,19 +262,22 @@
   },
   "active": "f61ae22b5fef03c9",
   "lastOpenFiles": [
+    "1-matematica/14-regla-de-la-cadena.md",
     "3-codigo/34-proyecto-una-neurona.md",
+    "1-matematica/12-derivadas.md",
+    "91-recursos.md",
+    "90-glosario.md",
+    "0-inicio/02-notacion.md",
+    "3-codigo/31-como-encarar-la-implementacion.md",
     "3-codigo/33-verificar-y-depurar.md",
     "3-codigo/32-de-formulas-a-arreglos.md",
-    "3-codigo/31-como-encarar-la-implementacion.md",
     "2-red/29-sobreajuste.md",
     "2-red/28-inicializacion.md",
     "2-red/27-ejemplo-completo-a-mano.md",
     "2-red/25-descenso-de-gradiente.md",
     "2-red/26-retropropagacion.md",
     "1-matematica/11-vectores-y-matrices.md",
-    "1-matematica/12-derivadas.md",
     "1-matematica/13-gradiente.md",
-    "1-matematica/14-regla-de-la-cadena.md",
     "1-matematica/15-probabilidad-y-logaritmos.md",
     "2-red/21-la-neurona.md",
     "2-red/22-funciones-de-activacion.md",
@@ -268,9 +288,6 @@
     "Excalidraw/mapa-34-proyecto-una-neurona.excalidraw.md",
     "Excalidraw/mapa-33-donde-buscar-errores.excalidraw.md",
     "Excalidraw/mapa-32-formas.excalidraw.md",
-    "Excalidraw/mapa-31-piezas-del-programa.excalidraw.md",
-    "Excalidraw/mapa-29-sobreajuste.excalidraw.md",
-    "Excalidraw/mapa-28-inicializacion.excalidraw.md",
     "Excalidraw",
     "3-codigo",
     "2-red",
