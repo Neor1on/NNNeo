@@ -1,0 +1,8 @@
+{
+  "showRibbon": true,
+  "cssTheme": "GitHub Theme",
+  "enabledCssSnippets": [
+    "diagramas-tema"
+  ],
+  "showViewHeader": true
+}

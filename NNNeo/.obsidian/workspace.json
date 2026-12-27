@@ -1,0 +1,280 @@
+{
+  "main": {
+    "id": "c7ffcaad94c0c2b1",
+    "type": "split",
+    "children": [
+      {
+        "id": "af0b4f9d3c484c5d",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f61ae22b5fef03c9",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "3-codigo/31-como-encarar-la-implementacion.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "31-como-encarar-la-implementacion"
+            }
+          },
+          {
+            "id": "837cd8ea785240f1",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "1-matematica/12-derivadas.md",
+                "mode": "preview",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "12-derivadas"
+            }
+          },
+          {
+            "id": "03aae7dea28530ce",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "0-inicio/02-notacion.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "02-notacion"
+            }
+          },
+          {
+            "id": "cc13e54dc04a6fe4",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "90-glosario.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "90-glosario"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "e64449db70cfd829",
+    "type": "split",
+    "children": [
+      {
+        "id": "d22d30a7fb50ef6a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "99a75600bcde3464",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorador de archivos"
+            }
+          },
+          {
+            "id": "80893bae529a8d3a",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Buscar"
+            }
+          },
+          {
+            "id": "cbf107eb92a1e789",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Marcadores"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "f00248559fa82b8b",
+    "type": "split",
+    "children": [
+      {
+        "id": "76fa4468b7b9227e",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a5270e9aa377e4a4",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "0-inicio/02-notacion.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Enlaces entrantes"
+            }
+          },
+          {
+            "id": "35c38eebf0ef4ee9",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "0-inicio/02-notacion.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Enlaces salientes"
+            }
+          },
+          {
+            "id": "2524baa3419767f7",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Etiquetas"
+            }
+          },
+          {
+            "id": "c1a8e7678699dd23",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Todas las propiedades"
+            }
+          },
+          {
+            "id": "5e7aeeae451835ec",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "0-inicio/02-notacion.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Esquema"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Abrir selector rápido": false,
+      "graph:Abrir vista gráfica": false,
+      "canvas:Crear nuevo lienzo": false,
+      "daily-notes:Abrir la nota de hoy": false,
+      "templates:Insertar plantilla": false,
+      "command-palette:Abrir paleta de comandos": false,
+      "bases:Crear nueva base": false,
+      "obsidian-excalidraw-plugin:Nuevo Bosquejo": false
+    }
+  },
+  "active": "f61ae22b5fef03c9",
+  "lastOpenFiles": [
+    "3-codigo/34-proyecto-una-neurona.md",
+    "3-codigo/33-verificar-y-depurar.md",
+    "3-codigo/32-de-formulas-a-arreglos.md",
+    "3-codigo/31-como-encarar-la-implementacion.md",
+    "2-red/29-sobreajuste.md",
+    "2-red/28-inicializacion.md",
+    "2-red/27-ejemplo-completo-a-mano.md",
+    "2-red/25-descenso-de-gradiente.md",
+    "2-red/26-retropropagacion.md",
+    "1-matematica/11-vectores-y-matrices.md",
+    "1-matematica/12-derivadas.md",
+    "1-matematica/13-gradiente.md",
+    "1-matematica/14-regla-de-la-cadena.md",
+    "1-matematica/15-probabilidad-y-logaritmos.md",
+    "2-red/21-la-neurona.md",
+    "2-red/22-funciones-de-activacion.md",
+    "2-red/23-propagacion-hacia-adelante.md",
+    "2-red/24-funcion-de-perdida.md",
+    "Excalidraw/por-que-hace-falta-la-activacion.excalidraw.md",
+    "Excalidraw/mapa-35-proyecto-xor.excalidraw.md",
+    "Excalidraw/mapa-34-proyecto-una-neurona.excalidraw.md",
+    "Excalidraw/mapa-33-donde-buscar-errores.excalidraw.md",
+    "Excalidraw/mapa-32-formas.excalidraw.md",
+    "Excalidraw/mapa-31-piezas-del-programa.excalidraw.md",
+    "Excalidraw/mapa-29-sobreajuste.excalidraw.md",
+    "Excalidraw/mapa-28-inicializacion.excalidraw.md",
+    "Excalidraw",
+    "3-codigo",
+    "2-red",
+    "1-matematica",
+    "0-inicio"
+  ]
+}

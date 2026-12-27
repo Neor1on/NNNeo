@@ -1,0 +1,51 @@
+/* Colores de los dibujos y diagramas de este vault.
+   Los dibujos ya se leen sin este archivo (paleta oscura propia). Este fragmento
+   los conecta con las variables del tema: letra, colores y modo claro.
+   Solo afecta a los colores de esta paleta; otros dibujos quedan como estaban. */
+
+/* ---------- Excalidraw ---------- */
+:is(svg.excalidraw-svg, .excalidraw-svg svg) text { font-family: var(--font-text) !important; font-weight: 500; }
+:is(svg.excalidraw-svg, .excalidraw-svg svg) [stroke="#e6edf3" i] { stroke: var(--text-normal); }
+:is(svg.excalidraw-svg, .excalidraw-svg svg) [fill="#e6edf3" i] { fill: var(--text-normal); }
+:is(svg.excalidraw-svg, .excalidraw-svg svg) [stroke="#9ea7b3" i] { stroke: var(--text-muted); }
+:is(svg.excalidraw-svg, .excalidraw-svg svg) [fill="#9ea7b3" i] { fill: var(--text-muted); }
+:is(svg.excalidraw-svg, .excalidraw-svg svg) [stroke="#3d444d" i] { stroke: var(--background-modifier-border); }
+:is(svg.excalidraw-svg, .excalidraw-svg svg) [fill="#3d444d" i] { fill: var(--background-modifier-border); }
+:is(svg.excalidraw-svg, .excalidraw-svg svg) [stroke="#30363d" i] { stroke: var(--background-modifier-border); }
+:is(svg.excalidraw-svg, .excalidraw-svg svg) [fill="#30363d" i] { fill: var(--background-modifier-border); }
+:is(svg.excalidraw-svg, .excalidraw-svg svg) [stroke="#161b22" i] { stroke: var(--background-secondary); }
+:is(svg.excalidraw-svg, .excalidraw-svg svg) [fill="#161b22" i] { fill: var(--background-secondary); }
+:is(svg.excalidraw-svg, .excalidraw-svg svg) [stroke="#2a313b" i] { stroke: color-mix(in srgb, var(--text-muted) 15%, var(--background-secondary)); }
+:is(svg.excalidraw-svg, .excalidraw-svg svg) [fill="#2a313b" i] { fill: color-mix(in srgb, var(--text-muted) 15%, var(--background-secondary)); }
+:is(svg.excalidraw-svg, .excalidraw-svg svg) [stroke="#6cb6ff" i] { stroke: var(--color-blue); }
+:is(svg.excalidraw-svg, .excalidraw-svg svg) [fill="#6cb6ff" i] { fill: var(--color-blue); }
+:is(svg.excalidraw-svg, .excalidraw-svg svg) [stroke="#2b4057" i] { stroke: color-mix(in srgb, var(--color-blue) 24%, var(--background-secondary)); }
+:is(svg.excalidraw-svg, .excalidraw-svg svg) [fill="#2b4057" i] { fill: color-mix(in srgb, var(--color-blue) 24%, var(--background-secondary)); }
+:is(svg.excalidraw-svg, .excalidraw-svg svg) [stroke="#f47067" i] { stroke: var(--color-red); }
+:is(svg.excalidraw-svg, .excalidraw-svg svg) [fill="#f47067" i] { fill: var(--color-red); }
+:is(svg.excalidraw-svg, .excalidraw-svg svg) [stroke="#4b2f33" i] { stroke: color-mix(in srgb, var(--color-red) 24%, var(--background-secondary)); }
+:is(svg.excalidraw-svg, .excalidraw-svg svg) [fill="#4b2f33" i] { fill: color-mix(in srgb, var(--color-red) 24%, var(--background-secondary)); }
+:is(svg.excalidraw-svg, .excalidraw-svg svg) [stroke="#7ee787" i] { stroke: var(--color-green); }
+:is(svg.excalidraw-svg, .excalidraw-svg svg) [fill="#7ee787" i] { fill: var(--color-green); }
+:is(svg.excalidraw-svg, .excalidraw-svg svg) [stroke="#2f4c3a" i] { stroke: color-mix(in srgb, var(--color-green) 24%, var(--background-secondary)); }
+:is(svg.excalidraw-svg, .excalidraw-svg svg) [fill="#2f4c3a" i] { fill: color-mix(in srgb, var(--color-green) 24%, var(--background-secondary)); }
+:is(svg.excalidraw-svg, .excalidraw-svg svg) [stroke="#ffa657" i] { stroke: var(--color-orange); }
+:is(svg.excalidraw-svg, .excalidraw-svg svg) [fill="#ffa657" i] { fill: var(--color-orange); }
+:is(svg.excalidraw-svg, .excalidraw-svg svg) [stroke="#4e3c2f" i] { stroke: color-mix(in srgb, var(--color-orange) 24%, var(--background-secondary)); }
+:is(svg.excalidraw-svg, .excalidraw-svg svg) [fill="#4e3c2f" i] { fill: color-mix(in srgb, var(--color-orange) 24%, var(--background-secondary)); }
+:is(svg.excalidraw-svg, .excalidraw-svg svg) [stroke="#d2a8ff" i] { stroke: var(--color-purple); }
+:is(svg.excalidraw-svg, .excalidraw-svg svg) [fill="#d2a8ff" i] { fill: var(--color-purple); }
+:is(svg.excalidraw-svg, .excalidraw-svg svg) [stroke="#433d57" i] { stroke: color-mix(in srgb, var(--color-purple) 24%, var(--background-secondary)); }
+:is(svg.excalidraw-svg, .excalidraw-svg svg) [fill="#433d57" i] { fill: color-mix(in srgb, var(--color-purple) 24%, var(--background-secondary)); }
+:is(svg.excalidraw-svg, .excalidraw-svg svg) [stroke="#e3b341" i] { stroke: var(--color-yellow); }
+:is(svg.excalidraw-svg, .excalidraw-svg svg) [fill="#e3b341" i] { fill: var(--color-yellow); }
+:is(svg.excalidraw-svg, .excalidraw-svg svg) [stroke="#473f29" i] { stroke: color-mix(in srgb, var(--color-yellow) 24%, var(--background-secondary)); }
+:is(svg.excalidraw-svg, .excalidraw-svg svg) [fill="#473f29" i] { fill: color-mix(in srgb, var(--color-yellow) 24%, var(--background-secondary)); }
+
+/* ---------- Mermaid: clases usadas en las notas ---------- */
+.mermaid .azul :is(rect, polygon, path, circle, ellipse) { fill: color-mix(in srgb, var(--color-blue) 24%, var(--background-secondary)) !important; stroke: var(--color-blue) !important; stroke-width: 1.5px; }
+.mermaid .rojo :is(rect, polygon, path, circle, ellipse) { fill: color-mix(in srgb, var(--color-red) 24%, var(--background-secondary)) !important; stroke: var(--color-red) !important; stroke-width: 1.5px; }
+.mermaid .verde :is(rect, polygon, path, circle, ellipse) { fill: color-mix(in srgb, var(--color-green) 24%, var(--background-secondary)) !important; stroke: var(--color-green) !important; stroke-width: 1.5px; }
+.mermaid .naranja :is(rect, polygon, path, circle, ellipse) { fill: color-mix(in srgb, var(--color-orange) 24%, var(--background-secondary)) !important; stroke: var(--color-orange) !important; stroke-width: 1.5px; }
+.mermaid .morado :is(rect, polygon, path, circle, ellipse) { fill: color-mix(in srgb, var(--color-purple) 24%, var(--background-secondary)) !important; stroke: var(--color-purple) !important; stroke-width: 1.5px; }
+.mermaid .amarillo :is(rect, polygon, path, circle, ellipse) { fill: color-mix(in srgb, var(--color-yellow) 24%, var(--background-secondary)) !important; stroke: var(--color-yellow) !important; stroke-width: 1.5px; }
