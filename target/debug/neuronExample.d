@@ -1,1 +1,1 @@
-D:\Proyectos\NNNeo\NNNeo\target\debug\neuronExample.exe: D:\Proyectos\NNNeo\NNNeo\src\neuronExample.rs
+D:\Proyectos\NNNeo\NNNeo\target\debug\neuronExample.exe: D:\Proyectos\NNNeo\NNNeo\src\activation.rs D:\Proyectos\NNNeo\NNNeo\src\gradients.rs D:\Proyectos\NNNeo\NNNeo\src\loss.rs D:\Proyectos\NNNeo\NNNeo\src\neuron.rs D:\Proyectos\NNNeo\NNNeo\src\neuronExample.rs

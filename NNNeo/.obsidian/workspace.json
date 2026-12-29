@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "3-codigo/34-proyecto-una-neurona.md",
+                "file": "2-red/21-la-neurona.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "34-proyecto-una-neurona"
+              "title": "21-la-neurona"
             }
           },
           {
@@ -262,8 +262,8 @@
   },
   "active": "f61ae22b5fef03c9",
   "lastOpenFiles": [
-    "1-matematica/14-regla-de-la-cadena.md",
     "3-codigo/34-proyecto-una-neurona.md",
+    "1-matematica/14-regla-de-la-cadena.md",
     "1-matematica/12-derivadas.md",
     "91-recursos.md",
     "90-glosario.md",
